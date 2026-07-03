@@ -1,0 +1,9 @@
+Registrar y consultar reportes mediante una plataforma tecnológica es fundamental porque centraliza la información en tiempo real
+permitiendo una comunicación directa y transparente entre los ciudadanos y las autoridades. 
+El uso de herramientas digitales reduce significativamente la burocracia, agiliza los tiempos de respuesta 
+y evita el extravío de solicitudes que comúnmente ocurre con los canales físicos tradicionales. 
+Además, al poder consultar los reportes existentes, los miembros de la comunidad evitan duplicar incidencias de un mismo problema 
+y pueden hacer un seguimiento riguroso del estado de las soluciones. 
+Esto fomenta una participación ciudadana mucho más activa, organizada y colaborativa.
+Finalmente, la acumulación de estos datos estructurados le permite a los administradores identificar patrones de fallas concurrentes en la infraestructura 
+o el ambiente, optimizando la asignación de recursos públicos hacia las zonas que presentan mayor urgencia de atención.
